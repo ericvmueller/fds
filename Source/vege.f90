@@ -370,8 +370,8 @@ DO JJG=1,JBAR
 
       IF (LEVEL_SET_COUPLED_WIND) THEN
 
-         ! Check if sample height is in the mesh
-         IF (ZC(KBAR)<REF_WIND_HEIGHT) THEN
+         ! Check if the sample height above the local terrain is in the mesh
+         IF (ZC(KBAR)-Z_LS(IIG,JJG)<REF_WIND_HEIGHT) THEN
             U_LS(IIG,JJG) = 0.5_EB*(U(IIG-1,JJG,KBAR)+U(IIG,JJG,KBAR))
             V_LS(IIG,JJG) = 0.5_EB*(V(IIG,JJG-1,KBAR)+V(IIG,JJG,KBAR))
          ELSE
@@ -436,7 +436,7 @@ DO JJG=1,JBAR
 
       ! Include Rothermel slope factor
 
-      PHI_S = SQRT(PHI_S_X(IIG,JJG)+PHI_S_Y(IIG,JJG))
+      PHI_S = SQRT(PHI_S_X(IIG,JJG)**2+PHI_S_Y(IIG,JJG)**2)
 
       IF (PHI_S > 0.0_EB) THEN
 
