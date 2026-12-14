@@ -183,6 +183,11 @@ $QFDS -d Complex_Geometry geom_helium_air_isothermal_1mesh.fds
 $QFDS -p 4 -d Complex_Geometry geom_helium_air_isothermal_4mesh.fds
 $QFDS -d Complex_Geometry geom_burner_blocked_edges_N16_1mesh.fds
 $QFDS -p 4 -d Complex_Geometry geom_burner_blocked_edges_N16_4mesh.fds
+$QFDS -d Complex_Geometry geom_bar_blowing_suction_shift_0p002_N20.fds
+$QFDS -d Complex_Geometry geom_bar_blowing_suction_shift_0p0095_N20.fds
+$QFDS -d Complex_Geometry geom_bar_blowing_suction_shift_0p0105_N20.fds
+$QFDS -d Complex_Geometry geom_bar_blowing_suction_30deg_N20.fds
+$QFDS -d Complex_Geometry geom_bar_blowing_suction_tilted_N20.fds
 $QFDS -d Complex_Geometry gable_building_wind_45deg_N32_1mesh.fds
 $QFDS -p 8 -d Complex_Geometry gable_building_wind_45deg_N32_8mesh.fds
 
@@ -200,6 +205,7 @@ $QFDS -d Controls rms_cov_corr.fds
 $QFDS -d Controls rms_example.fds
 $QFDS -d Controls special_time_ramps.fds
 $QFDS -p 4 -d Controls spreading_fire.fds
+$QFDS -d Controls time_shrink_test.fds
 # if [ "$QUEUE" == "" ]; then
 #     QUEUE='batch'
 # fi
@@ -295,8 +301,6 @@ $QFDS -d Flowfields rising_bubble_helium_1mesh.fds
 $QFDS -d Flowfields rising_bubble_les_1mesh.fds
 $QFDS -p 2 -d Flowfields tracer_diffusion_coarse_fine.fds
 $QFDS -p 2 -d Flowfields tracer_diffusion_coarse_fine_les.fds
-$QFDS -p 2 -d Flowfields poiseuille_coarse_fine_N10.fds
-$QFDS -p 2 -d Flowfields poiseuille_fine_coarse_N10.fds
 $QFDS -p 3 -d Flowfields rising_bubble_helium_3mesh.fds
 $QFDS -p 3 -d Flowfields rising_bubble_les_3mesh.fds
 $QFDS -p 3 -d Flowfields stratified_rest_coarse_fine.fds
